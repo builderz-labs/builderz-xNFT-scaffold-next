@@ -78,8 +78,14 @@ To learn more about Solana and Next.js, take a look at the following resources:
 
 
 
-You can check out [the Cynova GitHub organization](https://github.com/cynova-enterprise) - your feedback and contributions are welcome!
+## Built by Builderz
 
-## Join our Discord
+[Builderz](https://builderz.dev) is a Solana and AI engineering studio. This repository is public software from the [Builderz Labs](https://github.com/builderz-labs) organization.
 
-For any questions, suggestions, join our discord at [https://discord.gg/cynova-enterprise](https://discord.gg/cynova-enterprise).
+Maintained by [Nyk](https://nyk.dev). [Sponsor ongoing open-source maintenance](https://github.com/sponsors/0xNyk) or follow [@nykdotdev](https://x.com/nykdotdev).
+
+## Links
+
+- [Website](https://builderz.dev)
+- [GitHub](https://github.com/builderz-labs)
+- [X](https://x.com/builderzdotdev)
