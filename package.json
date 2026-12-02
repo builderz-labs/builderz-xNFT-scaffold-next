@@ -28,7 +28,7 @@
     "react-dom": "^18.2.0",
     "react-icons": "^4.8.0",
     "react-paginate": "^8.2.0",
-    "react-router-dom": "^6.4.3",
+    "react-router-dom": "^7.18.7",
     "react-toastify": "^9.1.1",
     "react-xnft": "^0.2.0-latest.3375",
     "styled-components": "^5.3.6"
