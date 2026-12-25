@@ -40,8 +40,14 @@
     "autoprefixer": "^10.4.15",
     "eslint": "^8.56.0",
     "eslint-config-next": "^15.5.29",
-    "postcss": "^8.4.29",
+    "postcss": "^8.5.23",
     "tailwindcss": "^3.3.3",
     "typescript": "^5.3.3"
+  },
+  "overrides": {
+    "@babel/runtime": "7.29.16",
+    "next": {
+      "postcss": "8.5.23"
+    }
   }
 }
